@@ -1,3 +1,6 @@
+/* Snippet C - Infinite loop fixed:
+   count++ is increment operator and "count > 0" made count grow forever never became false.
+   count-- makes it move toward 0 and the loop ends. */
 #include <stdio.h>
 
 int main() {
