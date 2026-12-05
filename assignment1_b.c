@@ -1,3 +1,6 @@
+/* Snippet B - Logical error
+A single '=' sets a value (assignment), which made marks become 40 and always count as true.
+Changed '=' to '>=' so it checks if marks are 40 or more without changing the value. */
 #include <stdio.h>
 
 int main() {
